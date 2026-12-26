@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zaheer | Electronics Engineer Portfolio</title>
+<meta name="description" content="Portfolio of Zaheer, Electronics Engineer interested in PCB Design, IC Packaging and Embedded Systems.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #111827;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    color: white;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    color: #38bdf8;
+    font-size: 23px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px 8px 5px 0;
+}
+
+.button:hover {
+    background: #0369a1;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #172235;
+    border: 1px solid #29384f;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #172235;
+    border: 1px solid #334155;
+    color: #7dd3fc;
+    padding: 9px 15px;
+    margin: 6px;
+    border-radius: 20px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+a {
+    color: #38bdf8;
+}
+
+footer {
+    background: #111827;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+@media(max-width: 650px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">ZAHEER.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <h2>HELLO, WELCOME TO MY PORTFOLIO</h2>
+    <h1>I'm Zaheer.</h1>
+    <h2>Electronics & Communication Engineer</h2>
+
+    <p>
+        Interested in PCB Design, IC Packaging,
+        Semiconductor Technology and Embedded Systems.
+        Passionate about electronics hardware development
+        and solving real-world engineering problems.
+    </p>
+
+    <a href="#projects" class="button">Explore My Projects</a>
+    <a href="#contact" class="button">Contact Me</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+        I am an Electronics and Communication Engineering
+        graduate with an interest in electronics design,
+        embedded systems and semiconductor technologies.
+
+        I have practical project experience in ESP32,
+        microcontrollers, IoT systems, 3D printing and
+        LoRa communication.
+
+        I am currently developing my knowledge in PCB
+        design, IC packaging and high-speed interconnect
+        technologies.
+    </p>
+
+    <br>
+
+    <p><strong>Education:</strong> B.E. Electronics and Communication Engineering</p>
+    <p><strong>College:</strong> Grace College of Engineering</p>
+    <p><strong>CGPA:</strong> 8.16 (update if required)</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+        <span>Embedded C</span>
+        <span>STM32</span>
+        <span>ESP32</span>
+        <span>PCB Design</span>
+        <span>IC Packaging</span>
+        <span>Cadence Allegro</span>
+        <span>CAN Protocol</span>
+        <span>UART</span>
+        <span>SPI</span>
+        <span>I2C</span>
+        <span>Marlin Firmware</span>
+        <span>Arduino</span>
+        <span>IoT</span>
+        <span>3D Printing</span>
+    </div>
+
+    <p style="margin-top:20px;color:#94a3b8">
+        Note: List only the tools and skills you can
+        confidently explain or demonstrate.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Custom Built 3D Printer</h3>
+            <p>
+                Designed and developed a low-cost FDM
+                3D printer using microcontrollers,
+                stepper motors, Marlin firmware and
+                automatic bed levelling.
+            </p>
+            <br>
+            <a href="https://github.com/YOUR_USERNAME/3D-Printer"
+               target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>Smart Parking System</h3>
+            <p>
+                Developed an IoT-based parking system
+                using ESP32, ultrasonic sensors and
+                Firebase for real-time parking
+                slot monitoring.
+            </p>
+            <br>
+            <a href="https://github.com/YOUR_USERNAME/Smart-Parking-IoT"
+               target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>Smart Lock System</h3>
+            <p>
+                Developed a smart security system
+                using ESP32-CAM, RFID, biometric
+                authentication and Telegram integration.
+            </p>
+            <br>
+            <a href="https://github.com/YOUR_USERNAME/Smart-Lock-IoT"
+               target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>Resilient LoRa Communication</h3>
+            <p>
+                Designed a LoRa-based communication
+                system using ESP32-C3, SX1278,
+                GPS and OLED for remote communication
+                and emergency messaging.
+            </p>
+            <br>
+            <a href="https://github.com/YOUR_USERNAME/LoRa-Communication"
+               target="_blank">View Project →</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2 class="section-title">Internship & Experience</h2>
+
+    <div class="card">
+        <h3>ANCIT Consulting</h3>
+        <p><strong>Training:</strong> Embedded C Programming
+        and Automotive Software Development</p>
+        <ul>
+            <li>STM32 microcontroller programming</li>
+            <li>NXP S32K144 development</li>
+            <li>Automotive CAN communication</li>
+            <li>UART, SPI and I2C protocols</li>
+            <li>Automotive software development tools</li>
+        </ul>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>DIYguru</h3>
+            <p>eMobility and Battery Management System</p>
+        </div>
+
+        <div class="card">
+            <h3>NPTEL</h3>
+            <p>Micro Sensors and Nano Sensors</p>
+        </div>
+
+        <div class="card">
+            <h3>GUVI</h3>
+            <p>Python Basics</p>
+        </div>
+
+        <div class="card">
+            <h3>ANCIT Consulting</h3>
+            <p>Embedded C and Automotive Software</p>
+        </div>
+    </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+    <h2 class="section-title">My Resume</h2>
+    <p>You can download my resume below.</p>
+    <br>
+    <a href="resume.pdf" class="button" download>
+        Download Resume
+    </a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>I'm open to professional opportunities,
+       engineering collaborations and learning.</p>
+
+    <br>
+
+    <p>Email: <a href="mailto:YOUR_EMAIL@gmail.com">
+        YOUR_EMAIL@gmail.com</a></p>
+
+    <p>GitHub:
+        <a href="https://github.com/YOUR_USERNAME"
+           target="_blank">Visit My GitHub</a>
+    </p>
+
+    <p>LinkedIn:
+        <a href="YOUR_LINKEDIN_URL"
+           target="_blank">My LinkedIn Profile</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Zaheer | Engineering Portfolio</p>
+    <p>Designed with passion for technology.</p>
+</footer>
+
+</body>
+</html>
